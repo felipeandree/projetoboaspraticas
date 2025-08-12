@@ -1,0 +1,14 @@
+C:\projetos\estartandodevs\projeto1\obj\Debug\net8.0\projeto1.GeneratedMSBuildEditorConfig.editorconfig
+C:\projetos\estartandodevs\projeto1\obj\Debug\net8.0\projeto1.AssemblyInfoInputs.cache
+C:\projetos\estartandodevs\projeto1\obj\Debug\net8.0\projeto1.AssemblyInfo.cs
+C:\projetos\estartandodevs\projeto1\obj\Debug\net8.0\projeto1.csproj.CoreCompileInputs.cache
+C:\projetos\estartandodevs\projeto1\bin\Debug\net8.0\projeto1.exe
+C:\projetos\estartandodevs\projeto1\bin\Debug\net8.0\projeto1.deps.json
+C:\projetos\estartandodevs\projeto1\bin\Debug\net8.0\projeto1.runtimeconfig.json
+C:\projetos\estartandodevs\projeto1\bin\Debug\net8.0\projeto1.dll
+C:\projetos\estartandodevs\projeto1\bin\Debug\net8.0\projeto1.pdb
+C:\projetos\estartandodevs\projeto1\obj\Debug\net8.0\projeto1.dll
+C:\projetos\estartandodevs\projeto1\obj\Debug\net8.0\refint\projeto1.dll
+C:\projetos\estartandodevs\projeto1\obj\Debug\net8.0\projeto1.pdb
+C:\projetos\estartandodevs\projeto1\obj\Debug\net8.0\projeto1.genruntimeconfig.cache
+C:\projetos\estartandodevs\projeto1\obj\Debug\net8.0\ref\projeto1.dll
